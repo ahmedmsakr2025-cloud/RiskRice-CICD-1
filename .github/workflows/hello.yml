@@ -5,12 +5,12 @@ on: push
 jobs:
   greet:
     runs-on: ubuntu-latest
-    steps:
+   steps:
       - uses: actions/checkout@v4
       - name: Print context info
         run: |
           echo "Actor: ${{ github.actor }}"
           echo "Ref: ${{ github.ref }}"
           echo "OS: ${{ runner.os }}"
-          - name: Break on purpose
+      - name: Break on purpose
         run: exit 1
