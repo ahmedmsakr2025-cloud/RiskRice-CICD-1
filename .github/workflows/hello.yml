@@ -12,3 +12,5 @@ jobs:
           echo "Actor: ${{ github.actor }}"
           echo "Ref: ${{ github.ref }}"
           echo "OS: ${{ runner.os }}"
+          - name: Break on purpose
+        run: exit 1
